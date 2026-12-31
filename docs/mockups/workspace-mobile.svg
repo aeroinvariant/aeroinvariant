@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1760" viewBox="0 0 390 1760" role="img" aria-labelledby="mockup-title mockup-desc">
+  <title id="mockup-title">AeroInvariant reference workspace — mobile static concept mockup</title>
+  <desc id="mockup-desc">Static concept mockup, not an application. A reference library, invented group values and matching table, then citation and unresolved evidence note. Group A: 4; Group B: 7; Group C: 2; Group D: 5. Unitless, non-temporal values invented for this mockup. REF-003 is a reading reference, not the values’ origin. No checked claim or independent review.</desc>
+  <rect x="0" y="0" width="390" height="1760" rx="0" fill="#F3F6F9" />
+  <rect x="0" y="0" width="390" height="120" rx="0" fill="#172C44" />
+  <text x="16" y="32" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">AeroInvariant</text>
+  <text x="16" y="54" fill="#D9E6F3" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">Reference workspace</text>
+  <text x="374" y="54" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" text-anchor="end" id="concept-label">Static concept · v0.1</text>
+  <rect x="16" y="67" width="206" height="44" rx="7" fill="#172C44" stroke="#F3C465" stroke-width="3" />
+  <text x="119" y="94" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle" id="skip-link">Skip to reading area</text>
+  <text x="16" y="153" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" id="library-title">Library</text>
+  <rect x="16" y="170" width="358" height="45" rx="8" fill="#FFFFFF" stroke="#CED8E3" stroke-width="1" />
+  <text x="29" y="186" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700">REF-001</text>
+  <text x="29" y="205" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="nav-REF-001">Proofs &amp; sets</text>
+  <rect x="16" y="220" width="358" height="45" rx="8" fill="#FFFFFF" stroke="#CED8E3" stroke-width="1" />
+  <text x="29" y="236" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700">REF-002</text>
+  <text x="29" y="255" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="nav-REF-002">Elementary matrices</text>
+  <rect x="16" y="270" width="358" height="45" rx="8" fill="#DFEAF5" stroke="#315D83" stroke-width="2" />
+  <rect x="18" y="277" width="4" height="31" rx="2" fill="#315D83" />
+  <text x="29" y="286" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700">REF-003</text>
+  <text x="362" y="286" fill="#315D83" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700" text-anchor="end" id="selected-label">Selected</text>
+  <text x="29" y="305" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" id="nav-REF-003">Descriptive statistics</text>
+  <rect x="16" y="320" width="358" height="45" rx="8" fill="#FFFFFF" stroke="#CED8E3" stroke-width="1" />
+  <text x="29" y="336" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700">REF-004</text>
+  <text x="29" y="355" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="nav-REF-004">Reproducibility</text>
+  <rect x="16" y="370" width="358" height="45" rx="8" fill="#FFFFFF" stroke="#CED8E3" stroke-width="1" />
+  <text x="29" y="386" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700">REF-005</text>
+  <text x="29" y="405" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="nav-REF-005">Citation metadata</text>
+  <rect x="16" y="420" width="358" height="45" rx="8" fill="#FFFFFF" stroke="#CED8E3" stroke-width="1" />
+  <text x="29" y="436" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700">REF-006</text>
+  <text x="29" y="455" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="nav-REF-006">Web accessibility</text>
+  <text x="16" y="490" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400">Library / REF-003</text>
+  <text x="16" y="521" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" id="reading-title">Descriptive statistics</text>
+  <text x="16" y="546" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">Static example · invented values</text>
+  <rect x="16" y="565" width="358" height="288" rx="14" fill="#FFFFFF" stroke="#CED8E3" stroke-width="1" />
+  <text x="36" y="599" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" id="chart-title">Invented group values</text>
+  <text x="36" y="622" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">Unitless · non-temporal</text>
+  <text x="36" y="657" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="chart-label-A">Group A</text>
+  <rect x="122" y="638" width="100" height="25" rx="4" fill="#315D83" id="chart-bar-A" />
+  <text x="231" y="657" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" id="chart-value-A">4</text>
+  <text x="36" y="695" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="chart-label-B">Group B</text>
+  <rect x="122" y="676" width="175" height="25" rx="4" fill="#315D83" id="chart-bar-B" />
+  <text x="306" y="695" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" id="chart-value-B">7</text>
+  <text x="36" y="733" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="chart-label-C">Group C</text>
+  <rect x="122" y="714" width="50" height="25" rx="4" fill="#315D83" id="chart-bar-C" />
+  <text x="181" y="733" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" id="chart-value-C">2</text>
+  <text x="36" y="771" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="chart-label-D">Group D</text>
+  <rect x="122" y="752" width="125" height="25" rx="4" fill="#315D83" id="chart-bar-D" />
+  <text x="256" y="771" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" id="chart-value-D">5</text>
+  <line x1="122" y1="630" x2="122" y2="791" stroke="#465A71" stroke-width="1" />
+  <line x1="122" y1="791" x2="322" y2="791" stroke="#465A71" stroke-width="1" />
+  <line x1="122" y1="791" x2="122" y2="795" stroke="#465A71" stroke-width="1" />
+  <text x="122" y="815" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">0</text>
+  <line x1="172" y1="791" x2="172" y2="795" stroke="#465A71" stroke-width="1" />
+  <text x="172" y="815" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">2</text>
+  <line x1="222" y1="791" x2="222" y2="795" stroke="#465A71" stroke-width="1" />
+  <text x="222" y="815" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">4</text>
+  <line x1="272" y1="791" x2="272" y2="795" stroke="#465A71" stroke-width="1" />
+  <text x="272" y="815" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">6</text>
+  <line x1="322" y1="791" x2="322" y2="795" stroke="#465A71" stroke-width="1" />
+  <text x="322" y="815" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle">8</text>
+  <rect x="16" y="867" width="358" height="285" rx="14" fill="#FFFFFF" stroke="#CED8E3" stroke-width="1" />
+  <text x="36" y="900" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" id="table-title">Chart as text and table</text>
+  <text x="36" y="924" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">Group A: 4; Group B: 7;</text>
+  <text x="36" y="944" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">Group C: 2; Group D: 5.</text>
+  <rect x="32" y="961" width="326" height="35" rx="5" fill="#E9EFF5" />
+  <text x="44" y="984" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700">Label</text>
+  <text x="344" y="984" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" text-anchor="end">Value (unitless)</text>
+  <line x1="36" y1="1031" x2="354" y2="1031" stroke="#CED8E3" stroke-width="1" />
+  <text x="44" y="1019" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="table-label-A">Group A</text>
+  <text x="344" y="1019" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="end" id="table-value-A">4</text>
+  <line x1="36" y1="1066" x2="354" y2="1066" stroke="#CED8E3" stroke-width="1" />
+  <text x="44" y="1054" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="table-label-B">Group B</text>
+  <text x="344" y="1054" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="end" id="table-value-B">7</text>
+  <line x1="36" y1="1101" x2="354" y2="1101" stroke="#CED8E3" stroke-width="1" />
+  <text x="44" y="1089" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="table-label-C">Group C</text>
+  <text x="344" y="1089" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="end" id="table-value-C">2</text>
+  <line x1="36" y1="1136" x2="354" y2="1136" stroke="#CED8E3" stroke-width="1" />
+  <text x="44" y="1124" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" id="table-label-D">Group D</text>
+  <text x="344" y="1124" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-anchor="end" id="table-value-D">5</text>
+  <rect x="16" y="1166" width="358" height="536" rx="14" fill="#FFFFFF" stroke="#CED8E3" stroke-width="1" />
+  <text x="36" y="1201" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" id="evidence-title">Reference &amp; evidence</text>
+  <text x="36" y="1230" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700">READING REFERENCE</text>
+  <text x="36" y="1256" fill="#315D83" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" id="source-id">REF-003</text>
+  <text x="36" y="1284" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" id="citation-title">Introductory Statistics 2e</text>
+  <text x="36" y="1310" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">Barbara Illowsky · Susan Dean</text>
+  <text x="36" y="1332" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" id="citation-version">OpenStax · 2nd edition, 2023</text>
+  <text x="36" y="1354" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">Chapter 2 introduction</text>
+  <text x="36" y="1376" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">Accessed 2026-12-31</text>
+  <text x="36" y="1407" fill="#315D83" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" text-decoration="underline" id="citation-link">Read citation record</text>
+  <text x="36" y="1433" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" id="source-boundary">Reading reference, not data origin.</text>
+  <line x1="36" y1="1453" x2="354" y2="1453" stroke="#CED8E3" stroke-width="1" />
+  <text x="36" y="1484" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700">EVIDENCE NOTE</text>
+  <rect x="36" y="1499" width="143" height="32" rx="6" fill="#FFF3D9" stroke="#DECDAA" stroke-width="1" />
+  <circle cx="51" cy="1515" r="5" fill="none" stroke="#68431A" stroke-width="1.5" />
+  <text x="65" y="1520" fill="#68431A" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" id="evidence-status">Unresolved</text>
+  <text x="36" y="1558" fill="#17283D" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">Illustration v0.1</text>
+  <text x="36" y="1583" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">Origin: invented for this mockup.</text>
+  <text x="36" y="1607" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">Assumptions: static, unitless values.</text>
+  <text x="36" y="1631" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" id="evidence-limit">No measurements or checked claim.</text>
+  <text x="36" y="1655" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" id="review-status">Independent review: pending.</text>
+  <text x="16" y="1733" fill="#465A71" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" id="static-note">Concept only · no interactive controls</text>
+</svg>
